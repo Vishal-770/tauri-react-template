@@ -1,10 +1,7 @@
 # 🚀 Tauri + React + TypeScript Template
 
 [![Tauri](https://img.shields.io/badge/Tauri-2.0-blue?style=for-the-badge&logo=tauri)](https://tauri.app/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-bad1. **Clone your fork**
-   ```bash
-   git clone https://github.com/Vishal-770/tauri-react-template.git
-   ```ogo=react)](https://react.dev/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.1-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 
@@ -14,21 +11,21 @@ A modern, production-ready template for building cross-platform desktop applicat
 
 ## ✨ Features
 
-### 🎨 **Modern UI & UX**
+### 🎨 Modern UI & UX
 - Beautiful, responsive design with **shadcn/ui** components
 - **Dark/Light/System** theme support with no flash
 - Mobile-first responsive design
 - Professional navigation with mobile menu
 - Modern hero section and feature showcase
 
-### ⚡ **Performance & Developer Experience**
+### ⚡ Performance & Developer Experience
 - **Lightning fast** with Tauri's Rust backend
 - **Hot reload** development experience
 - **Type-safe** communication between frontend and backend
 - **Small bundle size** compared to Electron
 - **Cross-platform** (Windows, macOS, Linux)
 
-### 🛠 **Tech Stack**
+### 🛠 Tech Stack
 - **Frontend**: React 19, TypeScript, Tailwind CSS
 - **Backend**: Tauri 2.0 (Rust)
 - **UI Components**: shadcn/ui
@@ -38,7 +35,7 @@ A modern, production-ready template for building cross-platform desktop applicat
 - **Build Tool**: Vite
 - **Styling**: Tailwind CSS v4
 
-### 🔧 **Developer Tools**
+### 🔧 Developer Tools
 - ESLint & Prettier configuration
 - TypeScript strict mode
 - Path aliases (`@/` for `src/`)
@@ -50,6 +47,7 @@ A modern, production-ready template for building cross-platform desktop applicat
 ### Prerequisites
 
 Make sure you have the following installed:
+
 - **Node.js** (v18 or higher)
 - **Rust** (latest stable)
 - **System dependencies** for your platform:
@@ -225,20 +223,26 @@ If you find a bug or have a feature request:
 ### Development Setup
 
 1. **Fork the repository**
+
 2. **Clone your fork**
    ```bash
    git clone https://github.com/yourusername/tauri-react-template.git
    ```
+
 3. **Create a feature branch**
    ```bash
    git checkout -b feature/amazing-feature
    ```
+
 4. **Make your changes**
+
 5. **Test thoroughly**
+
 6. **Commit with conventional commits**
    ```bash
    git commit -m "feat: add amazing feature"
    ```
+
 7. **Push and create a pull request**
 
 ### Commit Convention
