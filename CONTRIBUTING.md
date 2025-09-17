@@ -26,7 +26,7 @@ We pledge to make participation in our project a harassment-free experience for 
 ### Reporting Bugs
 
 Before submitting a bug report:
-- Check if the issue already exists in our [issue tracker](https://github.com/yourusername/tauri-react-template/issues)
+- Check if the issue already exists in our [issue tracker](https://github.com/Vishal-770/tauri-react-template/issues)
 - Update to the latest version and see if the issue persists
 
 When submitting a bug report, include:
@@ -68,7 +68,7 @@ Include in your feature request:
 
 1. **Clone your fork**
    ```bash
-   git clone https://github.com/yourusername/tauri-react-template.git
+   git clone https://github.com/Vishal-770/tauri-react-template.git
    cd tauri-react-template
    ```
 
@@ -336,7 +336,7 @@ When adding new features:
 
 If you have questions about contributing:
 
-1. Check existing [discussions](https://github.com/yourusername/tauri-react-template/discussions)
+1. Check existing [discussions](https://github.com/Vishal-770/tauri-react-template/discussions)
 2. Create a new discussion
 3. Join our community chat (if available)
 4. Contact maintainers directly

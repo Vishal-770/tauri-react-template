@@ -61,7 +61,7 @@ const NavBar = () => {
           <div className="hidden md:flex md:items-center md:space-x-4">
             <Button variant="ghost" size="sm" asChild>
               <a
-                href="https://github.com/yourusername/tauri-react-template"
+                href="https://github.com/Vishal-770/tauri-react-template"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="gap-2"
@@ -123,7 +123,7 @@ const NavBar = () => {
                   <div className="pt-4 border-t">
                     <Button variant="outline" className="w-full gap-2" asChild>
                       <a
-                        href="https://github.com/yourusername/tauri-react-template"
+                        href="https://github.com/Vishal-770/tauri-react-template"
                         target="_blank"
                         rel="noopener noreferrer"
                       >

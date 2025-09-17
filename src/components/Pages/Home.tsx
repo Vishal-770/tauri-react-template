@@ -100,7 +100,7 @@ const Home = () => {
               </Button>
               <Button variant="outline" size="lg" asChild>
                 <a
-                  href="https://github.com/yourusername/tauri-react-template"
+                  href="https://github.com/Vishal-770/tauri-react-template"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="gap-2"
@@ -299,7 +299,7 @@ const Home = () => {
               </Button>
               <Button variant="outline" size="lg" asChild>
                 <a
-                  href="https://github.com/yourusername/tauri-react-template/fork"
+                  href="https://github.com/Vishal-770/tauri-react-template/fork"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="gap-2"

@@ -1,7 +1,10 @@
 # 🚀 Tauri + React + TypeScript Template
 
 [![Tauri](https://img.shields.io/badge/Tauri-2.0-blue?style=for-the-badge&logo=tauri)](https://tauri.app/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-bad1. **Clone your fork**
+   ```bash
+   git clone https://github.com/Vishal-770/tauri-react-template.git
+   ```ogo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.1-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 
@@ -58,7 +61,7 @@ Make sure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/tauri-react-template.git
+   git clone https://github.com/Vishal-770/tauri-react-template.git
    cd tauri-react-template
    ```
 
@@ -264,17 +267,17 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 Support
 
-- 📖 [Documentation](https://github.com/yourusername/tauri-react-template/wiki)
-- 🐛 [Issue Tracker](https://github.com/yourusername/tauri-react-template/issues)
-- 💬 [Discussions](https://github.com/yourusername/tauri-react-template/discussions)
-- 📧 [Contact](mailto:your.email@example.com)
+- 📖 [Documentation](https://github.com/Vishal-770/tauri-react-template/wiki)
+- 🐛 [Issue Tracker](https://github.com/Vishal-770/tauri-react-template/issues)
+- 💬 [Discussions](https://github.com/Vishal-770/tauri-react-template/discussions)
+- 📧 [Contact](https://www.linkedin.com/in/vishal-prabhu-130b1a323/)
 
 ---
 
 <div align="center">
 
-**[⭐ Star this repo](https://github.com/yourusername/tauri-react-template)** • **[🍴 Fork it](https://github.com/yourusername/tauri-react-template/fork)** • **[📝 Contribute](https://github.com/yourusername/tauri-react-template/blob/main/CONTRIBUTING.md)**
+**[⭐ Star this repo](https://github.com/Vishal-770/tauri-react-template)** • **[🍴 Fork it](https://github.com/Vishal-770/tauri-react-template/fork)** • **[📝 Contribute](https://github.com/Vishal-770/tauri-react-template/blob/main/CONTRIBUTING.md)**
 
-Made with ❤️ for the developer community
+Made with ❤️ by [Vishal](https://github.com/Vishal-770) for the developer community
 
 </div>
